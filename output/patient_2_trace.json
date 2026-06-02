@@ -1,0 +1,17 @@
+[
+  {
+    "step": 1,
+    "action": "OCR extraction",
+    "status": "success"
+  },
+  {
+    "step": 2,
+    "action": "Clinical parsing",
+    "status": "success"
+  },
+  {
+    "step": 3,
+    "action": "Conflict review",
+    "status": "flagged"
+  }
+]

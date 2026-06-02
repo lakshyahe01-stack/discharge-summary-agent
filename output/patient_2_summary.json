@@ -1,0 +1,19 @@
+{
+  "principal_diagnosis": "1) ACUTE GASTROESTERITIS WITH DEHYDRATION\n2) URINARY TRACT INFECTION",
+  "hospital_course": "Patient presented to us with above mentioned complaints. After evaluation, she\nwas admitted to ward, Initial mvestigations showed normal CBC, Serum\ncreatinine (1.65me/dl) done was elevated. Serum electrolytes done showed low\nserum sodium(128.00mnol/L). Urine routine done showed ketone bodies(+), 10-\nI2/hpf of pus cells, 15-20/hpf of epithelial cells with presence of bactreia hence\nurine culture and sensitivity sent- report awatted, She was treated with IV fluids,\nIV antibiotics, 1V PPI's, IV antiemetics and other supportive measures. USG\nabdomen and pelvis done showed Grade-I fatty liver changes and muldly\nedematous part of ascending colon upto the hepatic flexure- could represent\ncolitis. Repeat Serum Creatinine(].17mg/dl) done was normal. TSH and Free\nT4 done were normal. Stool routine done showed 2-4/hpf of red blood cells,\nplenty/hpf of pus cells. Patient was adviced to stay back for further\nmanagement but attenders not willing to the same, hence being discharged at\nrequest with following advice.",
+  "discharge_condition": "Hemodynamically stable",
+  "follow_up": "Urine culture and sensitivity sent- report awaited.\nReview immediately in case of fever, loose stools, vomiting, fatigue.\nReview on (9.034. 2026. CBC",
+  "discharge_medications": [
+    "EMESET 3",
+    "M STRONG",
+    "MEFTAL SPAS ITABSOS",
+    "RACIPER"
+  ],
+  "pending_results": [
+    "Urine culture and sensitivity"
+  ],
+  "flags": [
+    "Discharged at request",
+    "Possible diagnosis conflict"
+  ]
+}
